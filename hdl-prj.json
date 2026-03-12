@@ -1,0 +1,37 @@
+{
+  "files": [
+    {
+      "file": "./src/slave/i2c_slave_phy.vhd",
+      "language": "vhdl"
+    },
+    {
+      "file": "./src/slave/i2c_slave_reg_8x8.vhd",
+      "language": "vhdl"
+    },
+    {
+      "file": "./src/i2c_bit_transmit.vhd"
+    },
+    {
+      "file": "./src/i2c_defs.vhd"
+    },
+    {
+      "file": "./test/i2c_master_sim_pkg.vhd",
+      "language": "vhdl"
+    },
+    {
+      "file": "./test/i2c_master_sim_tb.vhd",
+      "language": "vhdl"
+    },
+    {
+      "file": "./test/i2c_bit_transmit_tb.vhd"
+    }
+  ],
+  "options": {
+    "ghdl_analysis": [
+      "--std=08",
+      "--workdir=work",
+      "--ieee=standard",
+      "-fexplicit"
+    ]
+  }
+}

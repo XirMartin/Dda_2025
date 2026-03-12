@@ -1,0 +1,10 @@
+#
+# Command translation filter for GTKWave
+#
+000 CMD_IDLE 
+001 CMD_WAIT 
+010 CMD_BIT0 
+011 CMD_BIT1 
+100 CMD_START
+101 CMD_STOP 
+110 CMD_RBIT 

@@ -1,0 +1,43 @@
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Archivos de sistema
+Thumbs.db
+.DS_Store
+
+# Config locales de editores
+.vscode/
+.idea/
+
+# Archivos generados comunes
+*.o
+*.obj
+*.exe
+*.out
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+
+# Quartus / simulación / compilados
+db/
+incremental_db/
+simulation/
+output_files/
+*.qws
+*.jdi
+*.smsg
+*.cmp
+*.qdf
+*.qpf.bak
+*.qsf.bak
+*.bak.*
+transcript
+vsim.wlf
+modelsim.ini
+work/
